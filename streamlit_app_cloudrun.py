@@ -49,10 +49,10 @@ def main():
     zip_code = st.text_input("Zip Code", "94105")
     city = st.text_input("City", "San Francisco")
     state = st.text_input("State", "CA")
-    age = st.number_input("Age", 30)
+    age = st.number_input("Age", min_value=1, value=30)
     gender = st.selectbox("Gender", ["male", "female", "other"])
     product_info = st.text_area(
-        "Product Info", 
+        "Description of the purchased product", 
         "This organic sunscreen offers superior sun protection without a sticky or greasy feel. With its lightweight, moisturizing cream texture, it keeps your skin hydrated and nourished. Formulated with 30% rice extract and grain fermented extracts, it's rich in vitamins B, C, E, amino acids, and minerals.\n\nThis sunscreen provides a natural, radiant glow without leaving a white cast, and it's perfect for those who want a moisturizing sunscreen that won't affect their makeup.\n\nKey Benefits:\n\nMoisturizing Cream Formula: Absorbs easily without pilling or white cast.\nStrong UV Protection: Shields skin from prolonged sun exposure with minimal ingredients.\nGrain Complex: Nourishes and strengthens skin's natural resilience.\nChoose Beauty of Joseon Relief Sun: Rice + Probiotics SPF50+/PA++++ for a moisturizing daily sunscreen that provides exceptional protection and nourishment, leaving your skin healthy and radiant"
     )
     prompt_customizations = st.text_area("Prompt Customizations", "")
