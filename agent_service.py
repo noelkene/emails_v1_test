@@ -10,6 +10,15 @@ import uuid
 import json
 import logging
 import os
+import vertexai
+
+# Initialize Vertex AI
+PROJECT_ID = os.getenv("GOOGLE_CLOUD_PROJECT", "platinum-banner-303105")
+LOCATION = os.getenv("LOCATION", "us-central1")
+os.environ['GOOGLE_CLOUD_PROJECT'] = PROJECT_ID
+os.environ['GOOGLE_CLOUD_LOCATION'] = LOCATION
+os.environ['GOOGLE_GENAI_USE_VERTEXAI'] = 'True'
+vertexai.init(project=PROJECT_ID, location=LOCATION)
 
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
