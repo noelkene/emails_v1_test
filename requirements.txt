@@ -1,0 +1,21 @@
+# Streamlit and core dependencies
+streamlit>=1.51.0
+asyncio-extras>=1.3.2
+
+# Google Cloud and Vertex AI dependencies  
+google-cloud-aiplatform[agent-engines]>=1.118.0
+google-adk>=1.15.0
+google-auth>=2.41.0
+google-auth-oauthlib>=1.0.0
+protobuf>=6.31.1
+google-api-core>=2.25.0
+google-api-python-client>=2.184.0
+google-genai>=1.40.0
+
+# HTTP and networking
+httpx>=0.28.0
+requests>=2.32.0
+
+# FastAPI for agent service (Cloud Run)
+fastapi>=0.118.0
+uvicorn>=0.37.0
